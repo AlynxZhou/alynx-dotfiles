@@ -14,7 +14,7 @@ TERM = "xterm-256color"
 [window]
 # dimensions = { columns = 0, lines = 0 }
 # position = "None"
-padding = { x = 2, y = 2 }
+padding = { x = 8, y = 8 }
 # dynamic_padding = false
 decorations = "Full"
 opacity = 0.9
@@ -42,71 +42,89 @@ offset = { x = 0, y = 0 }
 glyph_offset = { x = 0, y = 0 }
 builtin_box_drawing = true
 
-# Very basic One Dark colors.
+# Alynx One Dark colors (adapted from my Emacs themes).
 [colors.primary]
-background = "#282c34"
-foreground = "#abb2bf"
-# dim_foreground = "#CDD6F4"
-# bright_foreground = "#CDD6F4"
+background = "#282C34" # bg
+foreground = "#ABB2BF" # fg, mono-1
+dim_foreground = "#828997" # mono-2
+# bright_foreground = "#D7DAE0"
 
 [colors.cursor]
-cursor = "#528bff" # syntax-cursor-color, accent
+cursor = "#528BFF" # accent
 text = "CellBackground"
 
-# [colors.vi_mode_cursor]
-# cursor = "#528bff" # syntax-cursor-color, accent
-# text = "CellBackground"
+[colors.vi_mode_cursor]
+cursor = "#C678DD" # purple
+text = "CellBackground"
 
-# [colors.search.matches]
-# foreground = "#1E1E2E"
-# background = "#A6ADC8"
+[colors.search.matches]
+foreground = "#D19A66" # orange-1 (lazy-highlight)
+background = "#121417" # bg-1 (lazy-highlight)
 
-# [colors.search.focused_match]
-# foreground = "#1E1E2E"
-# background = "#A6E3A1"
+[colors.search.focused_match]
+foreground = "#282C34" # bg (isearch)
+background = "#D19A66" # orange-1 (isearch)
 
-# [colors.hints.start]
-# foreground = "#1E1E2E"
-# background = "#F9E2AF"
+[colors.hints.start]
+foreground = "#282C34" # bg (isearch)
+background = "#D19A66" # orange-1 (isearch)
 
-# [colors.hints.end]
-# foreground = "#1E1E2E"
-# background = "#A6ADC8"
+[colors.hints.end]
+foreground = "#D19A66" # orange-1 (lazy-highlight)
+background = "#121417" # bg-1 (lazy-highlight)
 
+# Comment this and Alacritty will use inverted colors.
 # [colors.line_indicator]
 # foreground = "None"
 # background = "None"
 
-# [colors.footer_bar]
-# foreground = "#1E1E2E"
-# background = "#A6ADC8"
+[colors.footer_bar]
+foreground = "#9DA5B4" # ui-fg (mode-line)
+background = "#21252B" # level-3-color (mode-line)
 
 [colors.selection]
-background = "#3e4451"
-text = "CellForeground" # syntax-selection-color
+background = "#3E4451" # selection
+text = "CellForeground"
 
 [colors.normal]
-black = "#585B70" # mono-3
-red = "#F38BA8" # red-1
-green = "#A6E3A1"
-yellow = "#F9E2AF" # orange-2
-blue = "#89B4FA"
-magenta = "#F5C2E7"
-cyan = "#94E2D5"
-white = "#A6ADC8" # mono-2
+black = "#21252B" # black, level-3-color
+red = "#E06C75" # red-1
+green = "#98C379" # green
+yellow = "#E5C07B" # orange-2
+blue = "#61AFEF" # blue
+magenta = "#C678DD" # purple
+cyan = "#56B6C2" # cyan
+white = "#ABB2BF" # fg, mono-1
 
-# [colors.bright]
-# [colors.dim]
+[colors.bright]
+black = "#5C6370" # mono-3 (comments)
+red = "#E88388" # brightened red-1
+green = "#A8CC8C" # brightened green
+yellow = "#EED096" # brightened orange-2
+blue = "#71BEF2" # brightened blue
+magenta = "#D290E4" # brightened purple
+cyan = "#66C2CD" # brightened cyan
+white = "#D7DAE0" # highlight white
+
+[colors.dim]
+black = "#181A1F" # border
+red = "#BE5046" # red-2
+green = "#7A9F60" # dimmed green
+yellow = "#D19A66" # orange-1
+blue = "#4E8EC2" # dimmed blue
+magenta = "#9E5FB0" # dimmed purple
+cyan = "#45929C" # dimmed cyan
+white = "#828997" # mono-2
 
 [colors]
 # indexed_colors = []
 transparent_background_colors = false
-draw_bold_text_with_bright_colors = true
+draw_bold_text_with_bright_colors = false
 
 [bell]
 animation = "EaseOutExpo"
 duration = 0
-color = "#C0C5CE"
+color = "#ABB2BF" # fg
 command = { program = "notify-send", args = ["alacritty", "bell",] }
 
 [selection]
