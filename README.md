@@ -28,10 +28,16 @@ $ ln -s $(pwd)/tmux ~/.config/tmux
 $ ln -s $(pwd)/screen/.screenrc ~/.screenrc
 ```
 
-## alacritty
+## Alacritty
 
 ```
 $ ln -s $(pwd)/alacritty ~/.config/alacritty
+```
+
+## Ghostty
+
+```
+$ ln -s $(pwd)/ghostty ~/.config/ghostty
 ```
 
 ## rime
@@ -40,7 +46,7 @@ $ ln -s $(pwd)/alacritty ~/.config/alacritty
 $ ln -s $(pwd)/rime ~/.config/ibus/rime
 ```
 
-## nvim
+## Neovim
 
 ```
 $ ln -s $(pwd)/nvim ~/.config/nvim
@@ -58,9 +64,9 @@ Or install it globally:
 # cp $(pwd)/fonts/fonts.conf /etc/fonts/local.conf
 ```
 
-## opencode
+## OpenCode
 
-opencode adds other files to config dir so we cannot directly link the dir.
+OpenCode adds other files to config dir so we cannot directly link the dir.
 
 `tui` for v1, `cli` for v2.
 
@@ -69,7 +75,7 @@ $ ln -s $(pwd)/opencode/tui.json ~/.config/opencode
 $ ln -s $(pwd)/opencode/cli.json ~/.config/opencode
 ```
 
-This will add a provider for my local qwen3.8-27b with llama.cpp.
+This will add a provider for my local `qwen3.8-27b` with `llama.cpp`.
 
 ```
 $ ln -s $(pwd)/opencode/opencode.jsonc ~/.config/opencode
