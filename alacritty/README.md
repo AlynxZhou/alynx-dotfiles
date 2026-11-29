@@ -1,4 +1,4 @@
-Alynx's alacritty configurations.
+Alynx's Alacritty configurations.
 =================================
 
 Generally nothing special, but One Dark theme, and `Ctrl+Shift+T` to `CreateNewWindow`.
