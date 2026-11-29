@@ -125,18 +125,12 @@ color = "#ABB2BF" # fg
 command = { program = "notify-send", args = ["alacritty", "bell",] }
 
 [selection]
-#semantic_escape_chars = ",│‘|:\"' ()[]{}<>\t"
+# semantic_escape_chars = ",│‘|:\"' ()[]{}<>\t"
 save_to_clipboard = true
 
-[cursor.style]
-shape = "Underline"
-blinking = "On"
-
-# [cursor.vi_mode_style]
-# shape = "Block"
-# blinking = "Off"
-
 [cursor]
+style = { shape = "Underline", blinking = "Off" }
+vi_mode_style = "None"
 blink_interval = 500
 blink_timeout = 0
 unfocused_hollow = true

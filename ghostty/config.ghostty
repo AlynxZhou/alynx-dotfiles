@@ -2,7 +2,7 @@ theme = Atom One Dark
 window-padding-x = 8
 window-padding-y = 8
 cursor-style = underline
-cursor-style-blink = true
+cursor-style-blink = false
 shell-integration-features = no-cursor
 
 font-family = Monaco
