@@ -1,9 +1,6 @@
 # Default Alacritty TOML configurations with my own tweaks.
 
 [general]
-import = [
-  "~/.config/alacritty/local.toml",
-]
 # working_directory = "None"
 live_config_reload = true
 ipc_socket = true
@@ -23,7 +20,7 @@ startup_mode = "Maximized"
 title = "Alacritty"
 dynamic_title = true
 class = { instance = "Alacritty", general = "Alacritty" }
-# decorations_theme_variant = "None"
+decorations_theme_variant = "Dark"
 resize_increments = true
 option_as_alt = "Both"
 # level = "Normal"
@@ -193,7 +190,7 @@ bindings = [
   # { key = "NumpadAdd", mods = "Control", action = "IncreaseFontSize" },
   # { key = "-", mods = "Control", action = "DecreaseFontSize" },
   # { key = "NumpadSubtract", mods = "Control", action = "DecreaseFontSize" },
-  { key = "T", mods = "Control|Shift", action = "SpawnNewInstance" },
+  { key = "T", mods = "Control|Shift", action = "CreateNewWindow" },
 ]
 
 

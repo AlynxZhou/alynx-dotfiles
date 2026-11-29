@@ -1,7 +1,7 @@
 Alynx's alacritty configurations.
 =================================
 
-Generally nothing special, but One Dark theme, and `Ctrl+Shift+T` to `SpawnNewInstance`.
+Generally nothing special, but One Dark theme, and `Ctrl+Shift+T` to `CreateNewWindow`.
 
 The YAML configurations is deprecated, use the TOML configurations now.
 
