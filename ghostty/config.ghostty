@@ -1,0 +1,22 @@
+theme = Atom One Dark
+window-padding-x = 8
+window-padding-y = 8
+cursor-style = underline
+cursor-style-blink = true
+shell-integration-features = no-cursor
+
+font-family = Monaco
+font-size = 14
+
+macos-option-as-alt = true
+mouse-hide-while-typing = true
+# Uncomment this if the SSH server has no `xterm-ghostty` in `terminfo`.
+term = xterm-256color
+
+# Follow GNOME Terminal.
+copy-on-select = false
+confirm-close-surface = true
+gtk-single-instance = true
+
+# Configurations in this file will cover previous configurations.
+config-file = ?local.ghostty
