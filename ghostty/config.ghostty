@@ -6,8 +6,6 @@ background-opacity = 0.8
 background-blur = true
 cursor-style = underline
 cursor-style-blink = false
-# The default underline cursor is too thin.
-adjust-cursor-thickness = 300%
 # shell-integration-features = no-cursor
 
 font-family = Monaco
