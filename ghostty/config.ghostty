@@ -1,9 +1,14 @@
 theme = Atom One Dark
 window-padding-x = 8
 window-padding-y = 8
+background-opacity = 0.8
+# background-opacity-cells = true
+background-blur = true
 cursor-style = underline
 cursor-style-blink = false
-shell-integration-features = no-cursor
+# The default underline cursor is too thin.
+adjust-cursor-thickness = 300%
+# shell-integration-features = no-cursor
 
 font-family = Monaco
 font-size = 14
