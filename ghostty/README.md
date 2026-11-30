@@ -5,6 +5,4 @@ The default font size `14` is too small for macOS, create `~/.config/ghostty/loc
 
 ```
 font-size = 18
-# Tweak this if the default cursor is too thin.
-# adjust-cursor-thickness = 1
 ```

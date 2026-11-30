@@ -13,6 +13,8 @@ font-size = 14
 
 cursor-style = underline
 cursor-style-blink = false
+# The default thickness is too thin.
+adjust-cursor-thickness = 1
 # Not sure why this is required, my zsh already uses underline cursor.
 shell-integration-features = no-cursor
 
