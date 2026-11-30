@@ -1,25 +1,31 @@
+# Uncomment this if the SSH server has no `xterm-ghostty` in `terminfo`.
+term = xterm-256color
+
 theme = Atom One Dark
 window-padding-x = 8
 window-padding-y = 8
 background-opacity = 0.8
 # background-opacity-cells = true
 background-blur = true
-cursor-style = underline
-cursor-style-blink = false
-# shell-integration-features = no-cursor
 
 font-family = Monaco
 font-size = 14
 
-macos-option-as-alt = true
+cursor-style = underline
+cursor-style-blink = false
+# Not sure why this is required, my zsh already uses underline cursor.
+shell-integration-features = no-cursor
+
 mouse-hide-while-typing = true
-# Uncomment this if the SSH server has no `xterm-ghostty` in `terminfo`.
-term = xterm-256color
 
 # Follow GNOME Terminal.
 copy-on-select = false
 confirm-close-surface = true
 gtk-single-instance = true
+
+macos-option-as-alt = true
+# It is ugly.
+macos-titlebar-proxy-icon = hidden
 
 # Configurations in this file will cover previous configurations.
 config-file = ?local.ghostty
