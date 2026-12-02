@@ -87,6 +87,14 @@ This will add my custom agents.
 $ ln -s $(pwd)/opencode/agents ~/.config/opencode
 ```
 
+## Agents
+
+Shared resources (skills, etc) for all agents:
+
+```
+$ ln -s $(pwd)/agents ~/.agents
+```
+
 ## yt-dlp
 
 ```
