@@ -42,8 +42,18 @@ $ ln -s $(pwd)/ghostty ~/.config/ghostty
 
 ## rime
 
+First backup your old ibus-rime or squirrel configurations.
+
+### ibus-rime for Linux
+
 ```
 $ ln -s $(pwd)/rime ~/.config/ibus/rime
+```
+
+### squirrel for macOS
+
+```
+$ ln -s $(pwd)/rime ~/Library/Rime
 ```
 
 ## Neovim

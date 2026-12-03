@@ -2,3 +2,14 @@ build/
 *.userdb/
 user.yaml
 installation.yaml
+
+aurora_pinyin.dict.yaml
+aurora_pinyin.schema.yaml
+
+zhwiki.dict.yaml
+zhwikisource.dict.yaml
+
+emoji_suggestion.yaml
+opencc/emoji_category.txt
+opencc/emoji_word.txt
+opencc/emoji.json
