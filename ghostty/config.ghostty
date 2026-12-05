@@ -18,6 +18,11 @@ adjust-cursor-thickness = 1
 # Not sure why this is required, my zsh already uses underline cursor.
 shell-integration-features = no-cursor
 
+# By default, Ghostty shares the same position and thickness for underline
+# cursor and underline, which is a bad idea that makes cursor invisible.
+# adjust-underline-position = -1
+adjust-underline-thickness = -1
+
 mouse-hide-while-typing = true
 
 # Follow GNOME Terminal.
